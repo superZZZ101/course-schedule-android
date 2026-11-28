@@ -2,6 +2,14 @@
 
 原生 Android（Kotlin + Jetpack Compose）高校课程表应用，参考 WakeUp 课程表视觉风格（淡紫蓝渐变背景、莫兰迪圆角课程卡片、半透明「非本周」展示与非整节精确时间落位）。
 
+## 下载安装
+
+**[⬇ 下载最新安装包（course-schedule-v1.0.0-debug.apk）](https://github.com/superZZZ101/course-schedule-android/releases/latest)**
+
+- 支持 Android 8.0+（`minSdk 26`），Debug 签名，可直接侧载安装。
+- 全部版本见 [Releases](https://github.com/superZZZ101/course-schedule-android/releases)。
+- 安装包 SHA-256：`042B56386743D77CEC3440CCAA2E42CE1971A9F37060174DFCA48AAF61FD49F4`
+
 ## 核心功能
 
 - **多渠道导入与导出**
