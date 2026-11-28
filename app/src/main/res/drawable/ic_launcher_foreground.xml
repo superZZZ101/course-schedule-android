@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Rounded timetable card frame -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,28 L80,28 Q84,28 84,32 L84,78 Q84,82 80,82 L28,82 Q24,82 24,78 L24,32 Q24,28 28,28 Z" />
+    <!-- Top header bar -->
+    <path
+        android:fillColor="#7BA4F0"
+        android:pathData="M28,28 L80,28 Q84,28 84,32 L84,41 L24,41 L24,32 Q24,28 28,28 Z" />
+    <!-- Colorful course tiles -->
+    <path
+        android:fillColor="#EB6F92"
+        android:pathData="M30,46 L44,46 Q46,46 46,48 L46,60 Q46,62 44,62 L30,62 Q28,62 28,60 L28,48 Q28,46 30,46 Z" />
+    <path
+        android:fillColor="#7CCACD"
+        android:pathData="M50,46 L60,46 Q62,46 62,48 L62,74 Q62,76 60,76 L50,76 Q48,76 48,74 L48,48 Q48,46 50,46 Z" />
+    <path
+        android:fillColor="#E48668"
+        android:pathData="M66,46 L78,46 Q80,46 80,48 L80,62 Q80,64 78,64 L66,64 Q64,64 64,62 L64,48 Q64,46 66,46 Z" />
+    <path
+        android:fillColor="#7BA4F0"
+        android:pathData="M30,66 L44,66 Q46,66 46,68 L46,74 Q46,76 44,76 L30,76 Q28,76 28,74 L28,68 Q28,66 30,66 Z" />
+</vector>
